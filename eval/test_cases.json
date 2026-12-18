@@ -1,0 +1,501 @@
+[
+  {
+    "id": "s01",
+    "seed": "test_56",
+    "turns": [
+      {
+        "q": "two kids sitting together on a tire swing",
+        "route": "search",
+        "gold": [
+          "test_56"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s02",
+    "seed": "test_716",
+    "turns": [
+      {
+        "q": "a little boy playing baseball",
+        "route": "search",
+        "gold": [
+          "test_716",
+          "test_512",
+          "test_916"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s03",
+    "seed": "test_728",
+    "turns": [
+      {
+        "q": "boys playing with their dogs on the beach",
+        "route": "search",
+        "gold": [
+          "test_728"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s04",
+    "seed": "test_857",
+    "turns": [
+      {
+        "q": "people watching fireworks at night",
+        "route": "search",
+        "gold": [
+          "test_857"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s05",
+    "seed": "test_588",
+    "turns": [
+      {
+        "q": "a football match in a big stadium",
+        "route": "search",
+        "gold": [
+          "test_588"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s06",
+    "seed": "test_806",
+    "turns": [
+      {
+        "q": "an old man shopping for food",
+        "route": "search",
+        "gold": [
+          "test_806"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s07",
+    "seed": "test_608",
+    "turns": [
+      {
+        "q": "a dog bitting on someone's finger",
+        "route": "search",
+        "gold": [
+          "test_608",
+          "test_394"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s08",
+    "seed": "test_530",
+    "turns": [
+      {
+        "q": "a kitten biting a girl's nose",
+        "route": "search",
+        "gold": [
+          "test_530"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s09",
+    "seed": "test_471",
+    "turns": [
+      {
+        "q": "a donkey pulling a cart",
+        "route": "search",
+        "gold": [
+          "test_471"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s10",
+    "seed": "test_990",
+    "turns": [
+      {
+        "q": "a coach talking to a rugby player",
+        "route": "search",
+        "gold": [
+          "test_990",
+          "test_160"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s11",
+    "seed": "test_305",
+    "turns": [
+      {
+        "q": "a dog jumping over a fence",
+        "route": "search",
+        "gold": [
+          "test_305",
+          "test_666"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s12",
+    "seed": "test_354",
+    "turns": [
+      {
+        "q": "three dogs standing in the snow",
+        "route": "search",
+        "gold": [
+          "test_354",
+          "test_833"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s13",
+    "seed": "test_700",
+    "turns": [
+      {
+        "q": "two little boys playing tramboline ",
+        "route": "search",
+        "gold": [
+          "test_700"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s14",
+    "seed": "test_325",
+    "turns": [
+      {
+        "q": "a white dog wearing a muzzle running on the grass",
+        "route": "search",
+        "gold": [
+          "test_325"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s15",
+    "seed": "test_560",
+    "turns": [
+      {
+        "q": "dogs playing in the beach",
+        "route": "search",
+        "gold": [
+          "test_560",
+          "test_278",
+          "test_749",
+          "test_869",
+          "test_653",
+          "test_728"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s16",
+    "seed": "test_922",
+    "turns": [
+      {
+        "q": "a woman singing and playing guitar on stage",
+        "route": "search",
+        "gold": [
+          "test_922"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s17",
+    "seed": "test_897",
+    "turns": [
+      {
+        "q": "a man surfing a big wave",
+        "route": "search",
+        "gold": [
+          "test_897",
+          "test_107",
+          "test_238",
+          "test_309",
+          "test_451",
+          "test_452",
+          "test_490",
+          "test_561",
+          "test_646",
+          "test_667",
+          "test_745",
+          "test_976"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s18",
+    "seed": "test_152",
+    "turns": [
+      {
+        "q": "people looking at a mountain through a big window",
+        "route": "search",
+        "gold": [
+          "test_152"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s19",
+    "seed": "test_28",
+    "turns": [
+      {
+        "q": "a person rock climbing on a cliff",
+        "route": "search",
+        "gold": [
+          "test_28",
+          "test_31",
+          "test_80",
+          "test_165",
+          "test_224",
+          "test_320",
+          "test_340",
+          "test_377",
+          "test_488",
+          "test_510",
+          "test_595",
+          "test_599",
+          "test_792",
+          "test_917",
+          "test_963"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s20",
+    "seed": "test_929",
+    "turns": [
+      {
+        "q": "people waiting for a subway train",
+        "route": "search",
+        "gold": [
+          "test_929"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s21",
+    "seed": "test_418",
+    "turns": [
+      {
+        "q": "greyhounds racing on a track",
+        "route": "search",
+        "gold": [
+          "test_418",
+          "test_119",
+          "test_328",
+          "test_355",
+          "test_506",
+          "test_634",
+          "test_838"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s22",
+    "seed": "test_685",
+    "turns": [
+      {
+        "q": "a black dog with a purple harness running",
+        "route": "search",
+        "gold": [
+          "test_685"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s23",
+    "seed": "test_871",
+    "turns": [
+      {
+        "q": "someone doing a handstand on the beach",
+        "route": "search",
+        "gold": [
+          "test_871",
+          "test_856"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s24",
+    "seed": "test_213",
+    "turns": [
+      {
+        "q": "a girl jumping rope in a parking lot",
+        "route": "search",
+        "gold": [
+          "test_213"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s25",
+    "seed": "test_621",
+    "turns": [
+      {
+        "q": "a white dog catching a ball in the water",
+        "route": "search",
+        "gold": [
+          "test_621"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s26",
+    "seed": "test_136",
+    "turns": [
+      {
+        "q": "a hawk flying with its wings spread",
+        "route": "search",
+        "gold": [
+          "test_136"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s27",
+    "seed": "test_175",
+    "turns": [
+      {
+        "q": "a man leading a big black horse",
+        "route": "search",
+        "gold": [
+          "test_175"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s28",
+    "seed": "test_979",
+    "turns": [
+      {
+        "q": "kids cheering their hands in the air",
+        "route": "search",
+        "gold": [
+          "test_979"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s29",
+    "seed": "test_302",
+    "turns": [
+      {
+        "q": "a couple sitting on a rock",
+        "route": "search",
+        "gold": [
+          "test_302"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s30",
+    "seed": "test_735",
+    "turns": [
+      {
+        "q": "two people riding together on a motorcycle",
+        "route": "search",
+        "gold": [
+          "test_735"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c01",
+    "turns": [
+      {
+        "q": "hi, what can you do?",
+        "route": "chat"
+      }
+    ]
+  },
+  {
+    "id": "c02",
+    "turns": [
+      {
+        "q": "thanks a lot!",
+        "route": "chat"
+      }
+    ]
+  },
+  {
+    "id": "c03",
+    "turns": [
+      {
+        "q": "what is this app for?",
+        "route": "chat"
+      }
+    ]
+  },
+  {
+    "id": "f01",
+    "turns": [
+      {
+        "q": "find photos of a dog in water",
+        "route": "search"
+      },
+      {
+        "q": "what color is the dog in the first photo?",
+        "route": "current"
+      }
+    ]
+  },
+  {
+    "id": "f02",
+    "turns": [
+      {
+        "q": "show me people on a beach",
+        "route": "search"
+      },
+      {
+        "q": "how many people are in photo 2?",
+        "route": "current"
+      }
+    ]
+  },
+  {
+    "id": "f03",
+    "turns": [
+      {
+        "q": "kids playing soccer",
+        "route": "search"
+      },
+      {
+        "q": "are they wearing uniforms?",
+        "route": "current"
+      }
+    ]
+  }
+]

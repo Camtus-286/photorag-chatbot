@@ -1,0 +1,10 @@
+data/
+artifacts/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+
+chats/
+Claude outputs/
+.vscode/

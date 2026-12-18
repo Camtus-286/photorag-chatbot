@@ -1,0 +1,40 @@
+case,q,route_gold,route,rewritten,gold,got,rank
+s01,two kids sitting together on a tire swing,search,search,two kids sitting together on a tire swing,['test_56'],"['test_56', 'test_539', 'test_757', 'test_74', 'test_191']",1.0
+s02,a little boy playing baseball,search,search,a little boy playing baseball,['test_716'],"['test_512', 'test_716', 'test_916', 'test_108', 'test_942']",2.0
+s03,boys playing with their dogs on the beach,search,search,boys playing with their dogs on the beach,['test_728'],"['test_728', 'test_653', 'test_749', 'test_315', 'test_400']",1.0
+s04,people watching fireworks at night,search,search,people watching fireworks at night,['test_857'],"['test_857', 'test_708', 'test_878', 'test_216', 'test_411']",1.0
+s05,a football match in a big stadium,search,search,football match in a big stadium,['test_588'],"['test_588', 'test_159', 'test_875', 'test_587', 'test_481']",1.0
+s06,an old man shopping for food,search,search,old man shopping for food,['test_806'],"['test_806', 'test_661', 'test_934', 'test_149', 'test_290']",1.0
+s07,a dog bitting on someone's finger,search,search,a dog biting on someone's finger,"['test_608', 'test_394']","['test_394', 'test_608', 'test_192', 'test_113', 'test_530']",1.0
+s08,a kitten biting a girl's nose,search,search,a kitten biting a girl's nose,['test_530'],"['test_530', 'test_608', 'test_394', 'test_151', 'test_567']",1.0
+s09,a donkey pulling a cart,search,search,donkey pulling a cart,['test_471'],"['test_471', 'test_293', 'test_585', 'test_133', 'test_818']",1.0
+s10,a coach talking to a rugby player,search,search,coach talking to a rugby player,"['test_990', 'test_160']","['test_698', 'test_875', 'test_159', 'test_990', 'test_160']",4.0
+s11,a dog jumping over a fence,search,search,dog jumping over a fence,"['test_305', 'test_666']","['test_305', 'test_666', 'test_694', 'test_356', 'test_266']",1.0
+s12,three dogs standing in the snow,search,search,three dogs standing in the snow,"['test_354', 'test_833']","['test_403', 'test_354', 'test_833', 'test_818', 'test_364']",2.0
+s13,two little boys playing tramboline ,search,search,two little boys playing trampoline,['test_700'],"['test_700', 'test_415', 'test_163', 'test_800', 'test_157']",1.0
+s14,a white dog wearing a muzzle running on the grass,search,search,white dog wearing a muzzle running on the grass,['test_325'],"['test_325', 'test_243', 'test_526', 'test_964', 'test_664']",1.0
+s15,dogs playing in the beach,search,search,dogs playing on the beach,"['test_560', 'test_278']","['test_749', 'test_869', 'test_653', 'test_659', 'test_728']",
+s16,a woman singing and playing guitar on stage,search,search,woman singing and playing guitar on stage,['test_922'],"['test_922', 'test_638', 'test_393', 'test_597', 'test_103']",1.0
+s17,a man surfing a big wave,search,search,a man surfing a big wave,"['test_897', 'test_107', 'test_238', 'test_309', 'test_451', 'test_452', 'test_490', 'test_561', 'test_646', 'test_667', 'test_745', 'test_976']","['test_667', 'test_745', 'test_976', 'test_490', 'test_897']",1.0
+s18,people looking at a mountain through a big window,search,search,people looking at a mountain through a big window,['test_152'],"['test_152', 'test_793', 'test_31', 'test_39', 'test_423']",1.0
+s19,a person rock climbing on a cliff,search,search,a person rock climbing on a cliff,"['test_28', 'test_31', 'test_80', 'test_165', 'test_224', 'test_320', 'test_340', 'test_377', 'test_488', 'test_510', 'test_595', 'test_599', 'test_792', 'test_917', 'test_963']","['test_80', 'test_101', 'test_165', 'test_599', 'test_224']",1.0
+s20,people waiting for a subway train,search,search,people waiting for a subway train,['test_929'],"['test_929', 'test_635', 'test_402', 'test_13', 'test_885']",1.0
+s21,greyhounds racing on a track,search,search,greyhounds racing on a track,"['test_418', 'test_119', 'test_328', 'test_355', 'test_506', 'test_634', 'test_838']","['test_634', 'test_119', 'test_506', 'test_355', 'test_418']",1.0
+s22,a black dog with a purple harness running,search,search,black dog with a purple harness running,['test_685'],"['test_685', 'test_678', 'test_848', 'test_753', 'test_188']",1.0
+s23,someone doing a handstand on the beach,search,search,someone doing a handstand on the beach,"['test_871', 'test_856']","['test_871', 'test_856', 'test_388', 'test_982', 'test_953']",1.0
+s24,a girl jumping rope in a parking lot,search,search,a girl jumping rope in a parking lot,['test_213'],"['test_213', 'test_518', 'test_202', 'test_415', 'test_74']",1.0
+s25,a white dog catching a ball in the water,search,search,white dog catching a ball in the water,['test_621'],"['test_621', 'test_864', 'test_218', 'test_205', 'test_399']",1.0
+s26,a hawk flying with its wings spread,search,search,a hawk flying with its wings spread,['test_136'],"['test_136', 'test_699', 'test_834', 'test_451', 'test_314']",1.0
+s27,a man leading a big black horse,search,search,a man leading a big black horse,['test_175'],"['test_175', 'test_486', 'test_556', 'test_318', 'test_620']",1.0
+s28,kids cheering their hands in the air,search,search,kids cheering their hands in the air,['test_979'],"['test_979', 'test_81', 'test_193', 'test_542', 'test_430']",1.0
+s29,a couple sitting on a rock,search,search,a couple sitting on a rock,['test_302'],"['test_302', 'test_455', 'test_792', 'test_14', 'test_580']",1.0
+s30,two people riding together on a motorcycle,search,search,two people riding together on a motorcycle,['test_735'],"['test_735', 'test_534', 'test_210', 'test_380', 'test_347']",1.0
+c01,"hi, what can you do?",chat,chat,,,[],
+c02,thanks a lot!,chat,chat,,,[],
+c03,what is this app for?,chat,chat,,,[],
+f01,find photos of a dog in water,search,search,dog in water,,"['test_939', 'test_429', 'test_611', 'test_367', 'test_307']",
+f01,what color is the dog in the first photo?,current,current,,,[],
+f02,show me people on a beach,search,search,people on a beach,,"['test_957', 'test_796', 'test_255', 'test_564', 'test_733']",
+f02,how many people are in photo 2?,current,current,,,[],
+f03,kids playing soccer,search,search,kids playing soccer,,"['test_547', 'test_778', 'test_813', 'test_209', 'test_352']",
+f03,are they wearing uniforms?,current,current,,,[],
